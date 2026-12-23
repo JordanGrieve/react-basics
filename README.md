@@ -18,7 +18,8 @@ small app for each idea. For what I build now, see [my profile](https://github.c
 
 ## Run one
 
-Each folder is its own app, apart from `customReact`:
+You need Node.js 20.19 or newer in the 20 series, or 22.12 or newer. Each folder is its
+own app, apart from `customReact`:
 
 ```bash
 cd 06currencyconverter
